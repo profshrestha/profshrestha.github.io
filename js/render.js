@@ -13,7 +13,7 @@ async function renderPublications() {
     return `
       <div class="pub-item">
         <div class="pub-title">${p.title}</div>
-        <div class="pub-meta">Patent No. ${p.number} &mdash; Issued ${p.issued}</div>
+        <div class="pub-meta">Patent No. ${p.number} &mdash; ${p.status || 'Issued'} ${p.issued}</div>
       </div>`;
   }
 
